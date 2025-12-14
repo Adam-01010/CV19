@@ -8,7 +8,7 @@ using System.Runtime.CompilerServices;
 
 namespace CV19.ViewModels.Base
 {
-    internal abstract class ViewModels : INotifyPropertyChanged, IDisposable 
+    internal abstract class ViewModel : INotifyPropertyChanged, IDisposable 
     {
         public event PropertyChangedEventHandler PropertyChanged; 
         protected virtual void OnPropertyChanged([CallerMemberName] string propertyName = null)
@@ -24,10 +24,6 @@ namespace CV19.ViewModels.Base
             return true;
         }
 
-        //~ViewModels()
-        //{
-        //    Dispose(false);
-        //}
 
         public void Dispose()
         {
@@ -40,7 +36,6 @@ namespace CV19.ViewModels.Base
         {
             if (!disposing || _Disposed) return;
             _Disposed = true;
-
             // Освобождение управляемых ресурсов
         }
 
