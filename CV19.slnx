@@ -1,3 +1,6 @@
 <Solution>
+  <Folder Name="/Новая папка1/">
+    <Project Path="Tests/CV19Console/CV19Console.csproj" />
+  </Folder>
   <Project Path="CV19/CV19.csproj" />
 </Solution>
