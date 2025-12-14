@@ -1,7 +1,7 @@
 <Solution>
   <Folder Name="/Tests/">
     <Project Path="Tests/CV19Console/CV19Console.csproj" />
-    <Project Path="Tests/CV19WPFTest/CV19WPFTest.csproj" />
+    <Project Path="Tests/CV19WPFTest/CV19WPFTest.csproj" Id="36489494-0502-4772-8000-d3ae5d507f1e" />
   </Folder>
-  <Project Path="CV19/CV19.csproj" />
+  <Project Path="CV19/CV19.csproj" Id="2854991b-5217-4868-abea-07813685473a" />
 </Solution>
